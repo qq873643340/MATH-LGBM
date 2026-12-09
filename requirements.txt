@@ -1,0 +1,6 @@
+numpy==2.0.1
+pandas==2.3.3
+pyarrow==24.0.0
+scikit-learn==1.7.2
+lightgbm==4.6.0
+torch==2.8.0
